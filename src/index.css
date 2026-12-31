@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-wimbledon-green: #006633;
+  --color-wimbledon-deep: #0b2619;
+  --color-wimbledon-purple: #3b1a5a;
+  --color-wimbledon-gold: #c9a227;
+  --color-wimbledon-chalk: #f8f8f3;
+}
+
+:root {
+  --wm-bg: #eef4ef;
+  --wm-fg: #0e2418;
+  --wm-surface: rgba(250, 252, 249, 0.94);
+  --wm-surface-solid: #f7faf6;
+  --wm-border: rgba(11, 59, 36, 0.22);
+  --wm-muted: #425a4c;
+}
+
+.dark {
+  --wm-bg: #081c12;
+  --wm-fg: #f8f8f3;
+  --wm-surface: rgba(11, 34, 23, 0.94);
+  --wm-surface-solid: #0c2619;
+  --wm-border: rgba(201, 162, 39, 0.52);
+  --wm-muted: #b6c9bc;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--wm-bg);
+  color: var(--wm-fg);
+  font-family: var(--font-sans);
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtle-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: subtle-fade-in 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in {
+    animation: none;
+  }
+}

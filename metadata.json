@@ -1,0 +1,6 @@
+{
+  "name": "Wimbledon Championship Tennis",
+  "description": "A 3D Wimbledon Lawn Tennis game featuring standard ITF court dimensions, realistic Magnus-effect grass physics, tactical AI opponent, real-time WebSocket multiplayer, and RAG-grounded live English and Hindi commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
